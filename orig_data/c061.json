@@ -1,1 +1,1 @@
-{"id": 3813, "uuid": "9a80cb3f-cb40-40d2-9d84-40086d7ccc75", "hitokoto": "模拟只会猜题意,贪心只能过样例。数学上来先打表,DP一般看规律。组合数学靠运气,计算几何瞎暴力。图论一顿套模板,数论只会GCD。", "type": "f", "from": "网络", "from_who": null, "creator": "abc2237512422", "creator_uid": 1873, "reviewer": 0, "commit_from": "web", "created_at": "1534578919", "length": 64}
+{"id": 8857, "uuid": "cb0e8055-5b08-4b44-a373-14bfb9848856", "hitokoto": "亲近你的朋友，但更要亲近你的敌人。", "type": "h", "from": "教父2", "from_who": null, "creator": "Bambi5", "creator_uid": 13002, "reviewer": 1, "commit_from": "web", "created_at": "1662738249", "length": 17}
